@@ -1,0 +1,11 @@
+Model: XGBoost
+==================================================
+Accuracy: 0.9993
+Precision: 0.8125
+Recall: 0.7647
+F1-Score: 0.7879
+ROC-AUC: 0.9452
+TN: 9980
+FP: 3
+FN: 4
+TP: 13

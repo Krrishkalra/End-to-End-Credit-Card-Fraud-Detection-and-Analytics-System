@@ -1,0 +1,11 @@
+Model: Random_Forest
+==================================================
+Accuracy: 0.9992
+Precision: 0.9091
+Recall: 0.5882
+F1-Score: 0.7143
+ROC-AUC: 0.9288
+TN: 9982
+FP: 1
+FN: 7
+TP: 10

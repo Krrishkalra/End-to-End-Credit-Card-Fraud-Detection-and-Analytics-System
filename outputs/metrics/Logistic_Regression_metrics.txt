@@ -1,0 +1,11 @@
+Model: Logistic_Regression
+==================================================
+Accuracy: 0.9791
+Precision: 0.0596
+Recall: 0.7647
+F1-Score: 0.1106
+ROC-AUC: 0.9332
+TN: 9778
+FP: 205
+FN: 4
+TP: 13
